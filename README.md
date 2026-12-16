@@ -6,7 +6,7 @@ Type-safe middleware pipeline builder with parallel execution and React provider
 [![npm downloads](https://img.shields.io/npm/dm/@arckit/pipeline)](https://www.npmjs.com/package/@arckit/pipeline)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@arckit/pipeline)](https://bundlephobia.com/package/@arckit/pipeline)
 [![codecov](https://codecov.io/gh/arckit-dev/pipeline/graph/badge.svg)](https://codecov.io/gh/arckit-dev/pipeline)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 ## 📑 Table of Contents
 
