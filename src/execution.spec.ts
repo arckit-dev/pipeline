@@ -3,6 +3,8 @@ import { render } from './execution';
 
 const toHtml = (value: string) => `<div>${value}</div>`;
 
+const MockProvider = ({ children, value }: { children: unknown; value: string }) => `[${value}]${children}[/${value}]`;
+
 describe('render', () => {
   it('should execute handler with empty middlewares', async () => {
     const page = render<object, string>([])(async (_ctx, extra) => toHtml(extra));
@@ -55,8 +57,6 @@ describe('render', () => {
   });
 
   it('should collect providers from sequential middlewares', async () => {
-    const MockProvider = ({ children, value }: { children: unknown; value: string }) => `[${value}]${children}[/${value}]`;
-
     const middlewares = [
       async () => ({
         ctx: {},
@@ -72,8 +72,6 @@ describe('render', () => {
   });
 
   it('should collect providers from parallel middlewares', async () => {
-    const MockProvider = ({ children, value }: { children: unknown; value: string }) => `[${value}]${children}[/${value}]`;
-
     const middlewares = [
       [
         async () => ({

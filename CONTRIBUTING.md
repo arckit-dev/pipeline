@@ -45,7 +45,7 @@ pnpm test
 
 | Command | Description |
 |---------|-------------|
-| `pnpm build` | Build the library with [tsup](https://tsup.egoist.dev/) (ESM + CJS + declarations). |
+| `pnpm build` | Build the library with [tsdown](https://tsdown.dev/) (ESM + CJS + declarations). |
 | `pnpm dev` | Build in watch mode. |
 
 ### Testing
@@ -101,7 +101,7 @@ pnpm test
 
 ### Tools
 
-- [tsup](https://tsup.egoist.dev/): fast library bundler powered by esbuild
+- [tsdown](https://tsdown.dev/): library bundler powered by Rolldown
 - [Vitest](https://vitest.dev/): unit test framework
 - [Biome](https://biomejs.dev/): fast linter and formatter
 - [Husky](https://typicode.github.io/husky/): git hooks for automatic checks
